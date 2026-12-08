@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora — Boutique</title>
+  <style>
+    :* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fffaf7;
+      color: #4a3636;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 6%;
+      background: #f8e6e1;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #9d5c63;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #4a3636;
+    }
+
+    .hero {
+      min-height: 420px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #f5dfe2, #ead8c7);
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 8vw, 72px);
+      margin-bottom: 15px;
+      color: #8f5158;
+    }
+
+    .hero p {
+      margin-bottom: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 26px;
+      border-radius: 30px;
+      background: #b96f77;
+      color: white;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 35px;
+      color: #9d5c63;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    .product {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(120, 82, 82, 0.10);
+      text-align: center;
+    }
+
+    .product-image {
+      height: 240px;
+      display: grid;
+      place-items: center;
+      background: #f3e4d7;
+      font-size: 70px;
+    }
+
+    .product-info {
+      padding: 20px;
+    }
+
+    .price {
+      display: block;
+      margin: 10px 0 16px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #ead8c7;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Aurora ✨</div>
+    <nav>
+      <a href="#vetements">Vêtements</a>
+      <a href="#bijoux">Bijoux</a>
+      <a href="#cosmetiques">Cosmétiques</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Bienvenue chez Aurora</h1>
+        <p>Des vêtements, bijoux et cosmétiques pour illuminer ta journée.</p>
+        <a class="button" href="#vetements">Découvrir</a>
+      </div>
+    </div>
+
+    <section id="vetements">
+      <h2>Vêtements</h2>
+      <div class="products">
+        <article class="product">
+          <div class="product-image">👗</div>
+          <div class="product-info">
+            <h3>Robe pastel</h3>
+            <span class="price">39,99 €</span>
+            <button class="button">Ajouter</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image">👚</div>
+          <div class="product-info">
+            <h3>Top élégant</h3>
+            <span class="price">24,99 €</span>
+            <button class="button">Ajouter</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bijoux">
+      <h2>Bijoux</h2>
+      <div class="products">
+        <article class="product">
+          <div class="product-image">📿</div>
+          <div class="product-info">
+            <h3>Collier Aurora</h3>
+            <span class="price">19,99 €</span>
+            <button class="button">Ajouter</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image">💍</div>
+          <div class="product-info">
+            <h3>Bague rose</h3>
+            <span class="price">14,99 €</span>
+            <button class="button">Ajouter</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cosmetiques">
+      <h2>Cosmétiques</h2>
+      <div class="products">
+        <article class="product">
+          <div class="product-image">💄</div>
+          <div class="product-info">
+            <h3>Rouge rose</h3>
+            <span class="price">12,99 €</span>
+            <button class="button">Ajouter</button>
+          </div>
+        </article>
+
+        <article class="product">
+          <div class="product-image">🧴</div>
+          <div class="product-info">
+            <h3>Crème douce</h3>
+            <span class="price">18,99 €</span>
+            <button class="button">Ajouter</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Aurora — Tous droits réservés
+  </footer>
+</body>
+</html>
